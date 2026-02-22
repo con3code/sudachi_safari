@@ -1,7 +1,7 @@
-# sudachi_js
+# Sudachi Safari Demo
 
-Sudachi (https://github.com/WorksApplications/Sudachi) を JavaScript で利用するための最小構成です。  
-この実装は純粋な書き直しではなく、`sudachi.rs` の WASM 実装を npm パッケージ経由で利用しています。
+Safari Web Extension で `sudachi-wasm333` を利用するための実装です。  
+解析の主経路は `sudachi-wasm333`（Full辞書）で、辞書受け渡しや起動タイミングに問題がある場合は内蔵WASM辞書へフォールバックします。
 
 ## できること
 
@@ -46,13 +46,13 @@ npm run build
 ## 実装メモ
 
 - トークン化APIは `src/sudachi-adapter.js` に集約
-- `tokenize()` の返却型が文字列/配列の両方に対応
-- モードは `A/B/C` を選択可能
+- 主経路は `sudachi-wasm333`（`SudachiStateless`）を使用
+- `A/B/C` モードを選択可能（内蔵WASM辞書の `A/B` 空結果時は `C` で再解析）
 
 ## 再利用向けモジュール構成
 
 - `src/index.js`: 外部公開用エントリ
-- `src/sudachi-adapter.js`: WASM Sudachi の共通ラッパー（トークン化と整形）
+- `src/sudachi-adapter.js`: `sudachi-wasm333` 主体の共通ラッパー（トークン化と整形）
 - `src/extension/native-bridge.js`: Safari extension からホストアプリへの native messaging 共通処理
 - `src/extension/analysis-service.js`: `wasm333` ベースの解析フロー（Full辞書が読めない場合は内蔵WASM辞書へフォールバック）
 - `src/extension/popup.js`: popup UI と Full辞書入力解決（Swift辞書バイト優先 + リモート資産フォールバック）
@@ -97,5 +97,6 @@ Swift側を別プロジェクトで再利用する場合は、最低限 `Shared 
 
 ## 注意点
 
-- 本リポジトリは Sudachi 辞書データを npm 依存として扱います
+- 本リポジトリの主解析エンジンは `sudachi-wasm333` です
+- `sudachi` 依存は内蔵WASM辞書フォールバック経路のために残しています
 - 辞書サイズの都合でバンドルサイズは大きくなります

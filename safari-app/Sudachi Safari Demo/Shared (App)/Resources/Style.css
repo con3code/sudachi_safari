@@ -1,0 +1,121 @@
+* {
+    -webkit-user-select: none;
+    -webkit-user-drag: none;
+    cursor: default;
+}
+
+:root {
+    color-scheme: light dark;
+
+    --spacing: 20px;
+}
+
+html {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+    gap: var(--spacing);
+    margin: 0 calc(var(--spacing) * 2);
+    height: 100%;
+
+    font: -apple-system-short-body;
+    text-align: center;
+}
+
+body:not(.platform-mac, .platform-ios) :is(.platform-mac, .platform-ios) {
+    display: none;
+}
+
+body:not(.platform-mac, .platform-ios) .platform-shared {
+    display: none;
+}
+
+body.platform-ios .platform-mac {
+    display: none;
+}
+
+body.platform-mac .platform-ios {
+    display: none;
+}
+
+body:not(.state-on, .state-off) :is(.state-on, .state-off) {
+    display: none;
+}
+
+body.state-on :is(.state-off, .state-unknown) {
+    display: none;
+}
+
+body.state-off :is(.state-on, .state-unknown) {
+    display: none;
+}
+
+button {
+    font-size: 1em;
+}
+
+.host-panel {
+    width: min(560px, 100%);
+    border: 1px solid color-mix(in oklab, canvasText 20%, canvas 80%);
+    border-radius: 12px;
+    padding: 14px;
+    text-align: left;
+    display: grid;
+    gap: 10px;
+}
+
+.host-panel h2 {
+    margin: 0;
+    font-size: 1.05rem;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.row-download {
+    justify-content: flex-start;
+}
+
+.row-toggle {
+    justify-content: space-between;
+}
+
+.row-toggle label {
+    font-size: 0.9rem;
+}
+
+.row-toggle input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+}
+
+.icon-button {
+    width: 24px;
+    height: 24px;
+    border-radius: 999px;
+    border: 1px solid color-mix(in oklab, canvasText 28%, canvas 72%);
+    background: transparent;
+    font-size: 0.95rem;
+    line-height: 1;
+    padding: 0;
+}
+
+#download-progress {
+    width: 100%;
+}
+
+#download-message,
+#dictionary-meta {
+    margin: 0;
+    font-size: 0.9rem;
+}

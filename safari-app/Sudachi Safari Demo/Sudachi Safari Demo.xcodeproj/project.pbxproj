@@ -1,0 +1,1085 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		24AA00000000000000000101 /* SudachiCoreConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24AA00000000000000000001 /* SudachiCoreConfig.swift */; };
+		24AA00000000000000000102 /* SudachiSettingsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24AA00000000000000000002 /* SudachiSettingsStore.swift */; };
+		24AA00000000000000000103 /* SudachiDictionaryStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24AA00000000000000000003 /* SudachiDictionaryStorage.swift */; };
+		24AA00000000000000000104 /* SudachiDictionaryReleaseClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24AA00000000000000000004 /* SudachiDictionaryReleaseClient.swift */; };
+		24AA00000000000000000105 /* SudachiDictionaryArchiveExtractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24AA00000000000000000005 /* SudachiDictionaryArchiveExtractor.swift */; };
+		24AA00000000000000000106 /* SudachiDictionaryRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24AA00000000000000000006 /* SudachiDictionaryRepository.swift */; };
+		24AA00000000000000000107 /* HostDictionaryManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24AA00000000000000000007 /* HostDictionaryManager.swift */; };
+		24AA00000000000000000111 /* SudachiCoreConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24AA00000000000000000001 /* SudachiCoreConfig.swift */; };
+		24AA00000000000000000112 /* SudachiSettingsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24AA00000000000000000002 /* SudachiSettingsStore.swift */; };
+		24AA00000000000000000113 /* SudachiDictionaryStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24AA00000000000000000003 /* SudachiDictionaryStorage.swift */; };
+		24AA00000000000000000114 /* SudachiDictionaryReleaseClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24AA00000000000000000004 /* SudachiDictionaryReleaseClient.swift */; };
+		24AA00000000000000000115 /* SudachiDictionaryArchiveExtractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24AA00000000000000000005 /* SudachiDictionaryArchiveExtractor.swift */; };
+		24AA00000000000000000116 /* SudachiDictionaryRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24AA00000000000000000006 /* SudachiDictionaryRepository.swift */; };
+		24AA00000000000000000117 /* HostDictionaryManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24AA00000000000000000007 /* HostDictionaryManager.swift */; };
+		24AA00000000000000000121 /* SudachiCoreConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24AA00000000000000000001 /* SudachiCoreConfig.swift */; };
+		24AA00000000000000000122 /* SudachiSettingsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24AA00000000000000000002 /* SudachiSettingsStore.swift */; };
+		24AA00000000000000000123 /* SudachiDictionaryStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24AA00000000000000000003 /* SudachiDictionaryStorage.swift */; };
+		24AA00000000000000000124 /* SudachiDictionaryReleaseClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24AA00000000000000000004 /* SudachiDictionaryReleaseClient.swift */; };
+		24AA00000000000000000125 /* SudachiDictionaryArchiveExtractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24AA00000000000000000005 /* SudachiDictionaryArchiveExtractor.swift */; };
+		24AA00000000000000000126 /* SudachiDictionaryRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24AA00000000000000000006 /* SudachiDictionaryRepository.swift */; };
+		24AA00000000000000000127 /* SudachiNativeMessageRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24AA00000000000000000008 /* SudachiNativeMessageRouter.swift */; };
+		24AA00000000000000000131 /* SudachiCoreConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24AA00000000000000000001 /* SudachiCoreConfig.swift */; };
+		24AA00000000000000000132 /* SudachiSettingsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24AA00000000000000000002 /* SudachiSettingsStore.swift */; };
+		24AA00000000000000000133 /* SudachiDictionaryStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24AA00000000000000000003 /* SudachiDictionaryStorage.swift */; };
+		24AA00000000000000000134 /* SudachiDictionaryReleaseClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24AA00000000000000000004 /* SudachiDictionaryReleaseClient.swift */; };
+		24AA00000000000000000135 /* SudachiDictionaryArchiveExtractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24AA00000000000000000005 /* SudachiDictionaryArchiveExtractor.swift */; };
+		24AA00000000000000000136 /* SudachiDictionaryRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24AA00000000000000000006 /* SudachiDictionaryRepository.swift */; };
+		24AA00000000000000000137 /* SudachiNativeMessageRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24AA00000000000000000008 /* SudachiNativeMessageRouter.swift */; };
+		24AA00000000000000000141 /* background.js in Resources */ = {isa = PBXBuildFile; fileRef = 24AA00000000000000000011 /* background.js */; };
+		24AA00000000000000000142 /* background.js in Resources */ = {isa = PBXBuildFile; fileRef = 24AA00000000000000000011 /* background.js */; };
+		24FD9B972F4AFD880026F608 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24FD9B962F4AFD880026F608 /* AppDelegate.swift */; };
+		24FD9B992F4AFD880026F608 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24FD9B982F4AFD880026F608 /* SceneDelegate.swift */; };
+		24FD9B9C2F4AFD880026F608 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 24FD9B9A2F4AFD880026F608 /* LaunchScreen.storyboard */; };
+		24FD9B9F2F4AFD880026F608 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 24FD9B9D2F4AFD880026F608 /* Main.storyboard */; };
+		24FD9BA82F4AFD880026F608 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24FD9BA72F4AFD880026F608 /* AppDelegate.swift */; };
+		24FD9BAB2F4AFD880026F608 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 24FD9BA92F4AFD880026F608 /* Main.storyboard */; };
+		24FD9BB22F4AFD880026F608 /* Sudachi Safari Demo Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 24FD9BB12F4AFD880026F608 /* Sudachi Safari Demo Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		24FD9BBC2F4AFD880026F608 /* Sudachi Safari Demo Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 24FD9BBB2F4AFD880026F608 /* Sudachi Safari Demo Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		24FD9BC12F4AFD880026F608 /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = 24FD9B862F4AFD870026F608 /* Main.html */; };
+		24FD9BC22F4AFD880026F608 /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = 24FD9B862F4AFD870026F608 /* Main.html */; };
+		24FD9BC32F4AFD880026F608 /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 24FD9B882F4AFD870026F608 /* Icon.png */; };
+		24FD9BC42F4AFD880026F608 /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 24FD9B882F4AFD870026F608 /* Icon.png */; };
+		24FD9BC52F4AFD880026F608 /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = 24FD9B892F4AFD870026F608 /* Style.css */; };
+		24FD9BC62F4AFD880026F608 /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = 24FD9B892F4AFD870026F608 /* Style.css */; };
+		24FD9BC72F4AFD880026F608 /* Script.js in Resources */ = {isa = PBXBuildFile; fileRef = 24FD9B8A2F4AFD870026F608 /* Script.js */; };
+		24FD9BC82F4AFD880026F608 /* Script.js in Resources */ = {isa = PBXBuildFile; fileRef = 24FD9B8A2F4AFD870026F608 /* Script.js */; };
+		24FD9BC92F4AFD880026F608 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24FD9B8B2F4AFD870026F608 /* ViewController.swift */; };
+		24FD9BCA2F4AFD880026F608 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24FD9B8B2F4AFD870026F608 /* ViewController.swift */; };
+		24FD9BCB2F4AFD880026F608 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 24FD9B8C2F4AFD880026F608 /* Assets.xcassets */; };
+		24FD9BCC2F4AFD880026F608 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 24FD9B8C2F4AFD880026F608 /* Assets.xcassets */; };
+		24FD9BCD2F4AFD880026F608 /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24FD9B8E2F4AFD880026F608 /* SafariWebExtensionHandler.swift */; };
+		24FD9BCE2F4AFD880026F608 /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24FD9B8E2F4AFD880026F608 /* SafariWebExtensionHandler.swift */; };
+		24FD9BE32F4AFD890026F608 /* popup.js in Resources */ = {isa = PBXBuildFile; fileRef = 24FD9BE02F4AFD890026F608 /* popup.js */; };
+		24FD9BE42F4AFD890026F608 /* popup.html in Resources */ = {isa = PBXBuildFile; fileRef = 24FD9BE12F4AFD890026F608 /* popup.html */; };
+		24FD9BE52F4AFD890026F608 /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = 24FD9BE22F4AFD890026F608 /* manifest.json */; };
+		24FD9BE62F4AFD890026F608 /* popup.js in Resources */ = {isa = PBXBuildFile; fileRef = 24FD9BE02F4AFD890026F608 /* popup.js */; };
+		24FD9BE72F4AFD890026F608 /* popup.html in Resources */ = {isa = PBXBuildFile; fileRef = 24FD9BE12F4AFD890026F608 /* popup.html */; };
+		24FD9BE82F4AFD890026F608 /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = 24FD9BE22F4AFD890026F608 /* manifest.json */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		24FD9BB32F4AFD880026F608 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 24FD9B802F4AFD870026F608 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 24FD9BB02F4AFD880026F608;
+			remoteInfo = "Sudachi Safari Demo Extension (iOS)";
+		};
+		24FD9BBD2F4AFD880026F608 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 24FD9B802F4AFD870026F608 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 24FD9BBA2F4AFD880026F608;
+			remoteInfo = "Sudachi Safari Demo Extension (macOS)";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		24FD9BD42F4AFD880026F608 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				24FD9BB22F4AFD880026F608 /* Sudachi Safari Demo Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		24FD9BDB2F4AFD880026F608 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				24FD9BBC2F4AFD880026F608 /* Sudachi Safari Demo Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		24AA00000000000000000001 /* SudachiCoreConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SudachiCoreConfig.swift; sourceTree = "<group>"; };
+		24AA00000000000000000002 /* SudachiSettingsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SudachiSettingsStore.swift; sourceTree = "<group>"; };
+		24AA00000000000000000003 /* SudachiDictionaryStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SudachiDictionaryStorage.swift; sourceTree = "<group>"; };
+		24AA00000000000000000004 /* SudachiDictionaryReleaseClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SudachiDictionaryReleaseClient.swift; sourceTree = "<group>"; };
+		24AA00000000000000000005 /* SudachiDictionaryArchiveExtractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SudachiDictionaryArchiveExtractor.swift; sourceTree = "<group>"; };
+		24AA00000000000000000006 /* SudachiDictionaryRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SudachiDictionaryRepository.swift; sourceTree = "<group>"; };
+		24AA00000000000000000007 /* HostDictionaryManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HostDictionaryManager.swift; sourceTree = "<group>"; };
+		24AA00000000000000000008 /* SudachiNativeMessageRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SudachiNativeMessageRouter.swift; sourceTree = "<group>"; };
+		24AA00000000000000000011 /* background.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = background.js; path = ../../../dist/extension/background.js; sourceTree = "<group>"; };
+		24DF53612F4B110D0000E183 /* Sudachi Safari Demo Extension (macOS).entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "Sudachi Safari Demo Extension (macOS).entitlements"; sourceTree = "<group>"; };
+		24DF53622F4B11310000E183 /* Sudachi Safari Demo (iOS).entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "Sudachi Safari Demo (iOS).entitlements"; sourceTree = "<group>"; };
+		24FD9B872F4AFD870026F608 /* Base */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = Base; path = Base.lproj/Main.html; sourceTree = "<group>"; };
+		24FD9B882F4AFD870026F608 /* Icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Icon.png; sourceTree = "<group>"; };
+		24FD9B892F4AFD870026F608 /* Style.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = Style.css; sourceTree = "<group>"; };
+		24FD9B8A2F4AFD870026F608 /* Script.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = Script.js; sourceTree = "<group>"; };
+		24FD9B8B2F4AFD870026F608 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		24FD9B8C2F4AFD880026F608 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		24FD9B8E2F4AFD880026F608 /* SafariWebExtensionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariWebExtensionHandler.swift; sourceTree = "<group>"; };
+		24FD9B932F4AFD880026F608 /* Sudachi Safari Demo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Sudachi Safari Demo.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		24FD9B962F4AFD880026F608 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		24FD9B982F4AFD880026F608 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		24FD9B9B2F4AFD880026F608 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		24FD9B9E2F4AFD880026F608 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		24FD9BA02F4AFD880026F608 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		24FD9BA52F4AFD880026F608 /* Sudachi Safari Demo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Sudachi Safari Demo.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		24FD9BA72F4AFD880026F608 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		24FD9BAA2F4AFD880026F608 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		24FD9BAC2F4AFD880026F608 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		24FD9BB12F4AFD880026F608 /* Sudachi Safari Demo Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "Sudachi Safari Demo Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		24FD9BB62F4AFD880026F608 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		24FD9BBB2F4AFD880026F608 /* Sudachi Safari Demo Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "Sudachi Safari Demo Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		24FD9BC02F4AFD880026F608 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		24FD9BE02F4AFD890026F608 /* popup.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = popup.js; path = ../../../dist/extension/popup.js; sourceTree = "<group>"; };
+		24FD9BE12F4AFD890026F608 /* popup.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = popup.html; path = ../../../dist/extension/popup.html; sourceTree = "<group>"; };
+		24FD9BE22F4AFD890026F608 /* manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = manifest.json; path = ../../../dist/extension/manifest.json; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		24FD9B902F4AFD880026F608 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		24FD9BA22F4AFD880026F608 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		24FD9BAE2F4AFD880026F608 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		24FD9BB82F4AFD880026F608 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		24AA0000000000000000000A /* Shared (Core) */ = {
+			isa = PBXGroup;
+			children = (
+				24AA00000000000000000001 /* SudachiCoreConfig.swift */,
+				24AA00000000000000000002 /* SudachiSettingsStore.swift */,
+				24AA00000000000000000003 /* SudachiDictionaryStorage.swift */,
+				24AA00000000000000000004 /* SudachiDictionaryReleaseClient.swift */,
+				24AA00000000000000000005 /* SudachiDictionaryArchiveExtractor.swift */,
+				24AA00000000000000000006 /* SudachiDictionaryRepository.swift */,
+			);
+			path = "Shared (Core)";
+			sourceTree = "<group>";
+		};
+		24FD9B7F2F4AFD870026F608 = {
+			isa = PBXGroup;
+			children = (
+				24DF53622F4B11310000E183 /* Sudachi Safari Demo (iOS).entitlements */,
+				24DF53612F4B110D0000E183 /* Sudachi Safari Demo Extension (macOS).entitlements */,
+				24AA0000000000000000000A /* Shared (Core) */,
+				24FD9B842F4AFD870026F608 /* Shared (App) */,
+				24FD9B8D2F4AFD880026F608 /* Shared (Extension) */,
+				24FD9B952F4AFD880026F608 /* iOS (App) */,
+				24FD9BA62F4AFD880026F608 /* macOS (App) */,
+				24FD9BB52F4AFD880026F608 /* iOS (Extension) */,
+				24FD9BBF2F4AFD880026F608 /* macOS (Extension) */,
+				24FD9B942F4AFD880026F608 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		24FD9B842F4AFD870026F608 /* Shared (App) */ = {
+			isa = PBXGroup;
+			children = (
+				24FD9B8B2F4AFD870026F608 /* ViewController.swift */,
+				24AA00000000000000000007 /* HostDictionaryManager.swift */,
+				24FD9B8C2F4AFD880026F608 /* Assets.xcassets */,
+				24FD9B852F4AFD870026F608 /* Resources */,
+			);
+			path = "Shared (App)";
+			sourceTree = "<group>";
+		};
+		24FD9B852F4AFD870026F608 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				24FD9B862F4AFD870026F608 /* Main.html */,
+				24FD9B882F4AFD870026F608 /* Icon.png */,
+				24FD9B892F4AFD870026F608 /* Style.css */,
+				24FD9B8A2F4AFD870026F608 /* Script.js */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		24FD9B8D2F4AFD880026F608 /* Shared (Extension) */ = {
+			isa = PBXGroup;
+			children = (
+				24FD9BDF2F4AFD890026F608 /* Resources */,
+				24FD9B8E2F4AFD880026F608 /* SafariWebExtensionHandler.swift */,
+				24AA00000000000000000008 /* SudachiNativeMessageRouter.swift */,
+			);
+			path = "Shared (Extension)";
+			sourceTree = "<group>";
+		};
+		24FD9B942F4AFD880026F608 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				24FD9B932F4AFD880026F608 /* Sudachi Safari Demo.app */,
+				24FD9BA52F4AFD880026F608 /* Sudachi Safari Demo.app */,
+				24FD9BB12F4AFD880026F608 /* Sudachi Safari Demo Extension.appex */,
+				24FD9BBB2F4AFD880026F608 /* Sudachi Safari Demo Extension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		24FD9B952F4AFD880026F608 /* iOS (App) */ = {
+			isa = PBXGroup;
+			children = (
+				24FD9B962F4AFD880026F608 /* AppDelegate.swift */,
+				24FD9B982F4AFD880026F608 /* SceneDelegate.swift */,
+				24FD9B9A2F4AFD880026F608 /* LaunchScreen.storyboard */,
+				24FD9B9D2F4AFD880026F608 /* Main.storyboard */,
+				24FD9BA02F4AFD880026F608 /* Info.plist */,
+			);
+			path = "iOS (App)";
+			sourceTree = "<group>";
+		};
+		24FD9BA62F4AFD880026F608 /* macOS (App) */ = {
+			isa = PBXGroup;
+			children = (
+				24FD9BA72F4AFD880026F608 /* AppDelegate.swift */,
+				24FD9BA92F4AFD880026F608 /* Main.storyboard */,
+				24FD9BAC2F4AFD880026F608 /* Info.plist */,
+			);
+			path = "macOS (App)";
+			sourceTree = "<group>";
+		};
+		24FD9BB52F4AFD880026F608 /* iOS (Extension) */ = {
+			isa = PBXGroup;
+			children = (
+				24FD9BB62F4AFD880026F608 /* Info.plist */,
+			);
+			path = "iOS (Extension)";
+			sourceTree = "<group>";
+		};
+		24FD9BBF2F4AFD880026F608 /* macOS (Extension) */ = {
+			isa = PBXGroup;
+			children = (
+				24FD9BC02F4AFD880026F608 /* Info.plist */,
+			);
+			path = "macOS (Extension)";
+			sourceTree = "<group>";
+		};
+		24FD9BDF2F4AFD890026F608 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				24FD9BE02F4AFD890026F608 /* popup.js */,
+				24AA00000000000000000011 /* background.js */,
+				24FD9BE12F4AFD890026F608 /* popup.html */,
+				24FD9BE22F4AFD890026F608 /* manifest.json */,
+			);
+			name = Resources;
+			path = "Shared (Extension)";
+			sourceTree = SOURCE_ROOT;
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		24FD9B922F4AFD880026F608 /* Sudachi Safari Demo (iOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 24FD9BD52F4AFD880026F608 /* Build configuration list for PBXNativeTarget "Sudachi Safari Demo (iOS)" */;
+			buildPhases = (
+				24FD9B8F2F4AFD880026F608 /* Sources */,
+				24FD9B902F4AFD880026F608 /* Frameworks */,
+				24FD9B912F4AFD880026F608 /* Resources */,
+				24FD9BD42F4AFD880026F608 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				24FD9BB42F4AFD880026F608 /* PBXTargetDependency */,
+			);
+			name = "Sudachi Safari Demo (iOS)";
+			packageProductDependencies = (
+			);
+			productName = "Sudachi Safari Demo (iOS)";
+			productReference = 24FD9B932F4AFD880026F608 /* Sudachi Safari Demo.app */;
+			productType = "com.apple.product-type.application";
+		};
+		24FD9BA42F4AFD880026F608 /* Sudachi Safari Demo (macOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 24FD9BDC2F4AFD880026F608 /* Build configuration list for PBXNativeTarget "Sudachi Safari Demo (macOS)" */;
+			buildPhases = (
+				24FD9BA12F4AFD880026F608 /* Sources */,
+				24FD9BA22F4AFD880026F608 /* Frameworks */,
+				24FD9BA32F4AFD880026F608 /* Resources */,
+				24FD9BDB2F4AFD880026F608 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				24FD9BBE2F4AFD880026F608 /* PBXTargetDependency */,
+			);
+			name = "Sudachi Safari Demo (macOS)";
+			packageProductDependencies = (
+			);
+			productName = "Sudachi Safari Demo (macOS)";
+			productReference = 24FD9BA52F4AFD880026F608 /* Sudachi Safari Demo.app */;
+			productType = "com.apple.product-type.application";
+		};
+		24FD9BB02F4AFD880026F608 /* Sudachi Safari Demo Extension (iOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 24FD9BD12F4AFD880026F608 /* Build configuration list for PBXNativeTarget "Sudachi Safari Demo Extension (iOS)" */;
+			buildPhases = (
+				24FD9BAD2F4AFD880026F608 /* Sources */,
+				24FD9BAE2F4AFD880026F608 /* Frameworks */,
+				24FD9BAF2F4AFD880026F608 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Sudachi Safari Demo Extension (iOS)";
+			packageProductDependencies = (
+			);
+			productName = "Sudachi Safari Demo Extension (iOS)";
+			productReference = 24FD9BB12F4AFD880026F608 /* Sudachi Safari Demo Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		24FD9BBA2F4AFD880026F608 /* Sudachi Safari Demo Extension (macOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 24FD9BD82F4AFD880026F608 /* Build configuration list for PBXNativeTarget "Sudachi Safari Demo Extension (macOS)" */;
+			buildPhases = (
+				24FD9BB72F4AFD880026F608 /* Sources */,
+				24FD9BB82F4AFD880026F608 /* Frameworks */,
+				24FD9BB92F4AFD880026F608 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Sudachi Safari Demo Extension (macOS)";
+			packageProductDependencies = (
+			);
+			productName = "Sudachi Safari Demo Extension (macOS)";
+			productReference = 24FD9BBB2F4AFD880026F608 /* Sudachi Safari Demo Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		24FD9B802F4AFD870026F608 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					24FD9B922F4AFD880026F608 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					24FD9BA42F4AFD880026F608 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					24FD9BB02F4AFD880026F608 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					24FD9BBA2F4AFD880026F608 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+				};
+			};
+			buildConfigurationList = 24FD9B832F4AFD870026F608 /* Build configuration list for PBXProject "Sudachi Safari Demo" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 24FD9B7F2F4AFD870026F608;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 24FD9B942F4AFD880026F608 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				24FD9B922F4AFD880026F608 /* Sudachi Safari Demo (iOS) */,
+				24FD9BA42F4AFD880026F608 /* Sudachi Safari Demo (macOS) */,
+				24FD9BB02F4AFD880026F608 /* Sudachi Safari Demo Extension (iOS) */,
+				24FD9BBA2F4AFD880026F608 /* Sudachi Safari Demo Extension (macOS) */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		24FD9B912F4AFD880026F608 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				24FD9BC32F4AFD880026F608 /* Icon.png in Resources */,
+				24FD9B9C2F4AFD880026F608 /* LaunchScreen.storyboard in Resources */,
+				24FD9BC12F4AFD880026F608 /* Main.html in Resources */,
+				24FD9BC72F4AFD880026F608 /* Script.js in Resources */,
+				24FD9BCB2F4AFD880026F608 /* Assets.xcassets in Resources */,
+				24FD9B9F2F4AFD880026F608 /* Main.storyboard in Resources */,
+				24FD9BC52F4AFD880026F608 /* Style.css in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		24FD9BA32F4AFD880026F608 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				24FD9BC42F4AFD880026F608 /* Icon.png in Resources */,
+				24FD9BC62F4AFD880026F608 /* Style.css in Resources */,
+				24FD9BAB2F4AFD880026F608 /* Main.storyboard in Resources */,
+				24FD9BC82F4AFD880026F608 /* Script.js in Resources */,
+				24FD9BCC2F4AFD880026F608 /* Assets.xcassets in Resources */,
+				24FD9BC22F4AFD880026F608 /* Main.html in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		24FD9BAF2F4AFD880026F608 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				24FD9BE62F4AFD890026F608 /* popup.js in Resources */,
+				24AA00000000000000000142 /* background.js in Resources */,
+				24FD9BE82F4AFD890026F608 /* manifest.json in Resources */,
+				24FD9BE72F4AFD890026F608 /* popup.html in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		24FD9BB92F4AFD880026F608 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				24FD9BE32F4AFD890026F608 /* popup.js in Resources */,
+				24AA00000000000000000141 /* background.js in Resources */,
+				24FD9BE52F4AFD890026F608 /* manifest.json in Resources */,
+				24FD9BE42F4AFD890026F608 /* popup.html in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		24FD9B8F2F4AFD880026F608 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				24FD9BC92F4AFD880026F608 /* ViewController.swift in Sources */,
+				24AA00000000000000000107 /* HostDictionaryManager.swift in Sources */,
+				24AA00000000000000000101 /* SudachiCoreConfig.swift in Sources */,
+				24AA00000000000000000102 /* SudachiSettingsStore.swift in Sources */,
+				24AA00000000000000000103 /* SudachiDictionaryStorage.swift in Sources */,
+				24AA00000000000000000104 /* SudachiDictionaryReleaseClient.swift in Sources */,
+				24AA00000000000000000105 /* SudachiDictionaryArchiveExtractor.swift in Sources */,
+				24AA00000000000000000106 /* SudachiDictionaryRepository.swift in Sources */,
+				24FD9B972F4AFD880026F608 /* AppDelegate.swift in Sources */,
+				24FD9B992F4AFD880026F608 /* SceneDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		24FD9BA12F4AFD880026F608 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				24FD9BCA2F4AFD880026F608 /* ViewController.swift in Sources */,
+				24AA00000000000000000117 /* HostDictionaryManager.swift in Sources */,
+				24AA00000000000000000111 /* SudachiCoreConfig.swift in Sources */,
+				24AA00000000000000000112 /* SudachiSettingsStore.swift in Sources */,
+				24AA00000000000000000113 /* SudachiDictionaryStorage.swift in Sources */,
+				24AA00000000000000000114 /* SudachiDictionaryReleaseClient.swift in Sources */,
+				24AA00000000000000000115 /* SudachiDictionaryArchiveExtractor.swift in Sources */,
+				24AA00000000000000000116 /* SudachiDictionaryRepository.swift in Sources */,
+				24FD9BA82F4AFD880026F608 /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		24FD9BAD2F4AFD880026F608 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				24FD9BCD2F4AFD880026F608 /* SafariWebExtensionHandler.swift in Sources */,
+				24AA00000000000000000127 /* SudachiNativeMessageRouter.swift in Sources */,
+				24AA00000000000000000121 /* SudachiCoreConfig.swift in Sources */,
+				24AA00000000000000000122 /* SudachiSettingsStore.swift in Sources */,
+				24AA00000000000000000123 /* SudachiDictionaryStorage.swift in Sources */,
+				24AA00000000000000000124 /* SudachiDictionaryReleaseClient.swift in Sources */,
+				24AA00000000000000000125 /* SudachiDictionaryArchiveExtractor.swift in Sources */,
+				24AA00000000000000000126 /* SudachiDictionaryRepository.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		24FD9BB72F4AFD880026F608 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				24FD9BCE2F4AFD880026F608 /* SafariWebExtensionHandler.swift in Sources */,
+				24AA00000000000000000137 /* SudachiNativeMessageRouter.swift in Sources */,
+				24AA00000000000000000131 /* SudachiCoreConfig.swift in Sources */,
+				24AA00000000000000000132 /* SudachiSettingsStore.swift in Sources */,
+				24AA00000000000000000133 /* SudachiDictionaryStorage.swift in Sources */,
+				24AA00000000000000000134 /* SudachiDictionaryReleaseClient.swift in Sources */,
+				24AA00000000000000000135 /* SudachiDictionaryArchiveExtractor.swift in Sources */,
+				24AA00000000000000000136 /* SudachiDictionaryRepository.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		24FD9BB42F4AFD880026F608 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 24FD9BB02F4AFD880026F608 /* Sudachi Safari Demo Extension (iOS) */;
+			targetProxy = 24FD9BB32F4AFD880026F608 /* PBXContainerItemProxy */;
+		};
+		24FD9BBE2F4AFD880026F608 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 24FD9BBA2F4AFD880026F608 /* Sudachi Safari Demo Extension (macOS) */;
+			targetProxy = 24FD9BBD2F4AFD880026F608 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		24FD9B862F4AFD870026F608 /* Main.html */ = {
+			isa = PBXVariantGroup;
+			children = (
+				24FD9B872F4AFD870026F608 /* Base */,
+			);
+			name = Main.html;
+			sourceTree = "<group>";
+		};
+		24FD9B9A2F4AFD880026F608 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				24FD9B9B2F4AFD880026F608 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		24FD9B9D2F4AFD880026F608 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				24FD9B9E2F4AFD880026F608 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		24FD9BA92F4AFD880026F608 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				24FD9BAA2F4AFD880026F608 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		24FD9BCF2F4AFD880026F608 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		24FD9BD02F4AFD880026F608 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		24FD9BD22F4AFD880026F608 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "macOS (Extension)/SudachiSafariExtension.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SSMZZ3ZVGE;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Sudachi Safari Demo Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.con3.Sudachi-Safari-Demo.Extension";
+				PRODUCT_NAME = "Sudachi Safari Demo Extension";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		24FD9BD32F4AFD880026F608 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "macOS (Extension)/SudachiSafariExtension.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SSMZZ3ZVGE;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Sudachi Safari Demo Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.con3.Sudachi-Safari-Demo.Extension";
+				PRODUCT_NAME = "Sudachi Safari Demo Extension";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		24FD9BD62F4AFD880026F608 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Sudachi Safari Demo (iOS).entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SSMZZ3ZVGE;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Sudachi Safari Demo";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.con3.Sudachi-Safari-Demo";
+				PRODUCT_NAME = "Sudachi Safari Demo";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		24FD9BD72F4AFD880026F608 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Sudachi Safari Demo (iOS).entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SSMZZ3ZVGE;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Sudachi Safari Demo";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.con3.Sudachi-Safari-Demo";
+				PRODUCT_NAME = "Sudachi Safari Demo";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		24FD9BD92F4AFD880026F608 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "Sudachi Safari Demo Extension (macOS).entitlements";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SSMZZ3ZVGE;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Sudachi Safari Demo Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 15.4;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.con3.Sudachi-Safari-Demo.Extension";
+				PRODUCT_NAME = "Sudachi Safari Demo Extension";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		24FD9BDA2F4AFD880026F608 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "Sudachi Safari Demo Extension (macOS).entitlements";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SSMZZ3ZVGE;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Sudachi Safari Demo Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 15.4;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.con3.Sudachi-Safari-Demo.Extension";
+				PRODUCT_NAME = "Sudachi Safari Demo Extension";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		24FD9BDD2F4AFD880026F608 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "macOS (App)/SudachiSafariApp.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SSMZZ3ZVGE;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Sudachi Safari Demo";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 15.4;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.con3.Sudachi-Safari-Demo";
+				PRODUCT_NAME = "Sudachi Safari Demo";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		24FD9BDE2F4AFD880026F608 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "macOS (App)/SudachiSafariApp.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = SSMZZ3ZVGE;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Sudachi Safari Demo";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 15.4;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.con3.Sudachi-Safari-Demo";
+				PRODUCT_NAME = "Sudachi Safari Demo";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		24FD9B832F4AFD870026F608 /* Build configuration list for PBXProject "Sudachi Safari Demo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				24FD9BCF2F4AFD880026F608 /* Debug */,
+				24FD9BD02F4AFD880026F608 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		24FD9BD12F4AFD880026F608 /* Build configuration list for PBXNativeTarget "Sudachi Safari Demo Extension (iOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				24FD9BD22F4AFD880026F608 /* Debug */,
+				24FD9BD32F4AFD880026F608 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		24FD9BD52F4AFD880026F608 /* Build configuration list for PBXNativeTarget "Sudachi Safari Demo (iOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				24FD9BD62F4AFD880026F608 /* Debug */,
+				24FD9BD72F4AFD880026F608 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		24FD9BD82F4AFD880026F608 /* Build configuration list for PBXNativeTarget "Sudachi Safari Demo Extension (macOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				24FD9BD92F4AFD880026F608 /* Debug */,
+				24FD9BDA2F4AFD880026F608 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		24FD9BDC2F4AFD880026F608 /* Build configuration list for PBXNativeTarget "Sudachi Safari Demo (macOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				24FD9BDD2F4AFD880026F608 /* Debug */,
+				24FD9BDE2F4AFD880026F608 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 24FD9B802F4AFD870026F608 /* Project object */;
+}

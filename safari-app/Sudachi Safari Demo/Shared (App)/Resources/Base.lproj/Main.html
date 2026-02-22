@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+
+    <link rel="stylesheet" href="../Style.css">
+    <script src="../Script.js" defer></script>
+</head>
+<body>
+    <img src="../Icon.png" width="128" height="128" alt="Sudachi Safari Demo Icon">
+    <p class="platform-ios">You can turn on Sudachi Safari Demo’s Safari extension in Settings. Full dictionary download is also available below.</p>
+    <p class="platform-mac state-unknown">You can turn on Sudachi Safari Demo’s extension in Safari Extensions preferences.</p>
+    <p class="platform-mac state-on">Sudachi Safari Demo’s extension is currently on. You can turn it off in Safari Extensions preferences.</p>
+    <p class="platform-mac state-off">Sudachi Safari Demo’s extension is currently off. You can turn it on in Safari Extensions preferences.</p>
+    <button class="platform-mac open-preferences">Quit and Open Safari Extensions Preferences…</button>
+
+    <section class="platform-shared host-panel">
+        <h2>Sudachi 設定</h2>
+
+        <div class="row row-download">
+            <button id="download-dict">Full辞書をダウンロード</button>
+            <button id="delete-dict" class="icon-button" title="ダウンロード済み辞書を削除" aria-label="ダウンロード済み辞書を削除">×</button>
+        </div>
+
+        <progress id="download-progress" max="1" value="0"></progress>
+        <p id="download-message">未ダウンロード</p>
+        <p id="dictionary-meta"></p>
+
+        <div class="row row-toggle">
+            <label for="persistent-cache-enabled">永続キャッシュを有効化</label>
+            <input id="persistent-cache-enabled" type="checkbox" />
+        </div>
+    </section>
+</body>
+</html>

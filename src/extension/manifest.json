@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Sudachi Safari Demo",
+  "version": "0.1.0",
+  "description": "Sudachi tokenizer demo for Safari Web Extension",
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval' 'unsafe-eval'; object-src 'self'; connect-src 'self' https://api.github.com https://github.com https://*.githubusercontent.com https://objects.githubusercontent.com https://release-assets.githubusercontent.com https://sudachi.s3.ap-northeast-1.amazonaws.com"
+  },
+  "action": {
+    "default_title": "Sudachi Demo",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "nativeMessaging"
+  ],
+  "host_permissions": [
+    "https://api.github.com/*",
+    "https://github.com/*",
+    "https://*.githubusercontent.com/*",
+    "https://objects.githubusercontent.com/*",
+    "https://release-assets.githubusercontent.com/*",
+    "https://sudachi.s3.ap-northeast-1.amazonaws.com/*"
+  ]
+}

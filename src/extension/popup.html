@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sudachi Demo</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: "Hiragino Sans", "Yu Gothic", sans-serif;
+      }
+
+      body {
+        margin: 0;
+        width: 360px;
+        background: linear-gradient(160deg, #f8fff4, #f0f7ff);
+        color: #0f172a;
+      }
+
+      main {
+        padding: 12px;
+        display: grid;
+        gap: 10px;
+      }
+
+      textarea {
+        width: 100%;
+        box-sizing: border-box;
+        min-height: 90px;
+        resize: vertical;
+      }
+
+      .row {
+        display: flex;
+        gap: 8px;
+        align-items: center;
+      }
+
+      button {
+        border: 0;
+        background: #0b6bcb;
+        color: white;
+        padding: 8px 14px;
+        border-radius: 8px;
+        cursor: pointer;
+      }
+
+      pre {
+        margin: 0;
+        background: white;
+        border: 1px solid #dbe2ea;
+        border-radius: 8px;
+        padding: 8px;
+        min-height: 120px;
+        overflow: auto;
+        white-space: pre-wrap;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <textarea id="text">京都大学で自然言語処理を研究しています。</textarea>
+      <div class="row">
+        <label for="mode">Mode</label>
+        <select id="mode">
+          <option value="A">A (short)</option>
+          <option value="B">B (middle)</option>
+          <option value="C" selected>C (long)</option>
+        </select>
+        <button id="run">解析</button>
+      </div>
+      <pre id="output"></pre>
+    </main>
+    <script type="module" src="./popup.js"></script>
+  </body>
+</html>

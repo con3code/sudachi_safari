@@ -1,0 +1,21 @@
+{
+  "name": "sudachi-js-safari",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sudachi JavaScript wrapper and Safari Web Extension example",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "build": "node ./scripts/build-extension.mjs",
+    "demo:node": "node ./examples/node-demo.mjs"
+  },
+  "dependencies": {
+    "sudachi": "^0.1.5",
+    "sudachi-wasm333": "^1.0.3"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
